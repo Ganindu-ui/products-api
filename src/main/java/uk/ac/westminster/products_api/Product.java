@@ -21,9 +21,14 @@ public class Product {
         return id;
     }
 
+    // Tute 2 : activity 3 ( 15 ) name got dissapeared cuz i commented the getter of the name
+    // also the id and price is not i haven't comment that getters?
     public String getName() {
         return name;
     }
+
+
+
 
     public double getPrice() {
         return price;
